@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Driftpin" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/void_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="void_black">#05070B</color>
+    <color name="ic_bg">#05070B</color>
+</resources>

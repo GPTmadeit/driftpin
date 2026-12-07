@@ -1,0 +1,16 @@
+# Build
+/build
+/app/build
+.gradle/
+/dist/
+
+# Local config / secrets — the release key lives in ~/.config/driftpin
+local.properties
+keystore.properties
+*.keystore
+*.jks
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store

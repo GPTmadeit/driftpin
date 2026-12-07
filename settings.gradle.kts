@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // osmdroid tiles library
+        maven { url = uri("https://repo1.maven.org/maven2") }
+    }
+}
+
+rootProject.name = "Driftpin"
+include(":app")
